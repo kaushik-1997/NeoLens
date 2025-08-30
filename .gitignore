@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js / React
+node_modules/
+frontend/dist/
+
+# Project specific
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/logs/*
+!backend/logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
